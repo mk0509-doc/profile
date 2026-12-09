@@ -23,13 +23,17 @@ Hi, I'm **MK**! I'm a Class 8 student who loves **music, singing and creating Yo
 
 Successfully completed the Preparatory Level of Telugu Popular & Film Music.
 
+[![Certificate – Artium School of Music](certificates/artium-telugu-film-music-preparatory.png)](certificates/artium-telugu-film-music-preparatory.pdf)
+
+📄 [View / download certificate (PDF)](certificates/artium-telugu-film-music-preparatory.pdf)
+
 ---
 
 ## 🎤 Music & Singing
 
 | Year | Activity | Details |
 |------|----------|---------|
-| 2025 | Popular & Film Music (Telugu) – Preparatory Course | Artium School of Music, Certificate of Achievement |
+| 2025 | Popular & Film Music (Telugu) – Preparatory Course | Artium School of Music, [Certificate](certificates/artium-telugu-film-music-preparatory.pdf) |
 | _Add more_ | | |
 
 **Currently learning:** Telugu popular & film music
