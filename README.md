@@ -34,9 +34,7 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 ---
 
-### 🥈 TAMA - Organization: Telugu Association of Metro Atlanta (TAMA)
-
-🏆 **Second Place – TAMA Kids Telugu Competition**
+### Telugu Association of Metro Atlanta -- Kids Telugu Competition
 
 **Award:** Second Prize – Aksharala Allari
 
