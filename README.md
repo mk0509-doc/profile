@@ -42,8 +42,6 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 **Category:** Sisindrilu
 
-**Organization:** Telugu Association of Metro Atlanta (TAMA)
-
 **Achievement Description:**
 
 Mokshashree Vaishnavi Adulla secured second place in the Aksharala Allari competition under the Sisindrilu category, organized by TAMA. This achievement highlights her Telugu language proficiency, vocabulary, linguistic abilities, and dedication to preserving her cultural heritage while pursuing her education in the United States.
