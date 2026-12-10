@@ -36,15 +36,28 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 ### 🥈 TAMA – Second Place
 
-**TAMA is Telugu Association of Metro Atlanta**  
-**Competition name: Aksharala Allari**  
-**Category: Telugu writing, reading, and speaking**
+🏆 **Second Place – TAMA Kids Telugu Competition**
 
-🏆 **Award:** 2nd Place
+**Award:** Second Prize – Aksharala Allari
 
-🌟 **Recognition:** Mokshashree demonstrated strong skills in Telugu writing, reading, and speaking in the Aksharala Allari competition. This achievement recognizes her Telugu language ability, clear communication, accuracy, confidence, and cultural knowledge. It was a Telugu language competition, not a singing competition, and highlights her dedication to developing fluency and proficiency through practice and consistent learning.
+**Category:** Sisindrilu
 
-**Skills:** Telugu Writing | Telugu Reading | Telugu Speaking | Language Fluency | Communication | Cultural Awareness
+**Organization:** Telugu Association of Metro Atlanta (TAMA)
+
+**Achievement Description:**
+
+Mokshashree Vaishnavi Adulla secured second place in the Aksharala Allari competition under the Sisindrilu category, organized by TAMA. This achievement highlights her Telugu language proficiency, vocabulary, linguistic abilities, and dedication to preserving her cultural heritage while pursuing her education in the United States.
+
+**Skills Demonstrated:**
+
+- Telugu language proficiency
+- Vocabulary and linguistic skills
+- Memory and quick thinking
+- Competitive spirit and self-confidence
+- Cultural awareness and appreciation
+- Commitment to multilingual learning
+
+**Achievement Category:** Language, Literature & Cultural Excellence
 
 [<img src="TAMA%202nd%20Price.png" width="450" height="380" alt="TAMA – Second Place">](TAMA%202nd%20Price.png)
 
@@ -93,7 +106,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 | Year | Activity | Details |
 |------|----------|---------|
 | 2025 | Telugu Popular & Film Music – Preparatory Course | Artium School of Music, [Certificate](artium-telugu-film-music-preparatory.pdf) |
-| 2026–2027 | TAMA participation | Continued development in Telugu reading, writing, and speaking |
+| 2026–2027 | TAMA participation | Continued development in Telugu language, vocabulary, and cultural learning |
 
 **Currently learning:** Telugu popular & film music
 
@@ -103,7 +116,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 
 | Year | Activity | Recognition | Details |
 |------|----------|-------------|---------|
-| 2026 | TAMA Aksharala Allari Competition | 2nd Place | Telugu writing, reading, and speaking — not singing |
+| 2026 | TAMA Aksharala Allari Competition | 2nd Place | Sisindrilu category, Telugu language proficiency |
 | 2026 | DECA Regional Competition | 3rd Place | Hospitality Services Team Decision Making |
 
 ---
@@ -120,7 +133,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 | Year | Achievement | Details |
 |------|-------------|---------|
 | 2024 | Student of the Month – Respect & Responsibility | Autrey Mill Middle School, nominated by Ms. Brill |
-| 2026 | TAMA Aksharala Allari Competition | 2nd Place in Telugu writing, reading, and speaking |
+| 2026 | TAMA Aksharala Allari Competition | 2nd Place in the Sisindrilu category |
 | 2026 | DECA Regional 3rd Place | Hospitality Services Team Decision Making |
 
 ---
@@ -128,7 +141,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 ## 🌟 Other Activities
 
 - Telugu language and cultural learning
-- TAMA competitions, including Telugu writing, reading, and speaking
+- TAMA competitions and Telugu language proficiency
 - DECA competitions and business case analysis
 - Positive leadership and citizenship through PBIS recognition
 
@@ -140,7 +153,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 |------|-----------|
 | December 16, 2024 | Named Student of the Month – Respect & Responsibility at Autrey Mill Middle School |
 | October 19, 2025 | Completed Preparatory Level Certification in Telugu Popular & Film Music at Artium School of Music |
-| 2026 | Earned 2nd Place in the TAMA Aksharala Allari Telugu language competition |
+| 2026 | Earned 2nd Place in the TAMA Aksharala Allari Sisindrilu category |
 | December 8, 2026 | Earned 3rd Place at the DECA Regional Hospitality Services Team Decision Making competition |
 
 ---
@@ -149,7 +162,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 
 - Class 8 student with a passion for music, singing, YouTube content creation, and business competitions.
 - Completed Preparatory Level Certification in Telugu Popular & Film Music (2025).
-- Earned 2nd Place in the TAMA Aksharala Allari Telugu writing, reading, and speaking competition.
+- Earned 2nd Place in the TAMA Aksharala Allari Sisindrilu category.
 - Earned 3rd Place at the DECA Regional Hospitality Services Team Decision Making competition (2026).
 - Recognized as Student of the Month for Respect & Responsibility at Autrey Mill Middle School (2024).
 
