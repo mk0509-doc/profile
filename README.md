@@ -1,6 +1,6 @@
 # 🎵 Mokshashree – Portfolio
 
-> Student | Singer | DECA Competitor | Aspiring YouTube Content Creator
+> Student | Singer | DECA Competitor | TAMA Performer | Aspiring YouTube Content Creator
 
 ## 👋 About Me
 
@@ -9,7 +9,7 @@ Hi, I'm **Mokshashree**! I'm a Class 8 student who enjoys music, singing, YouTub
 - 🎂 Birthday: 5th September
 - 📚 Studying: Class 8
 - 🎤 Interests: Music, Singing, YouTube Content Creation
-- 💼 Activities: DECA, hospitality management, teamwork, and problem-solving
+- 💼 Activities: DECA, TAMA, hospitality management, teamwork, and problem-solving
 
 ---
 
@@ -28,9 +28,25 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 **Skills:** Vocal Music | Performing Arts | Creativity | Self-Discipline | Cultural Awareness | Continuous Learning
 
-[<img src="artium-telugu-film-music-preparatory.png" width="400" height="330" alt="Certificate – Artium School of Music">](artium-telugu-film-music-preparatory.pdf)
+[<img src="artium-telugu-film-music-preparatory.png" width="450" height="380" alt="Certificate – Artium School of Music">](artium-telugu-film-music-preparatory.pdf)
 
 📄 [View / download certificate (PDF)](artium-telugu-film-music-preparatory.pdf)
+
+---
+
+### 🥈 TAMA – Second Place
+
+**Tamil Music Competition / Performance Recognition**
+
+- 🏆 Award: 2nd Place
+- 🎤 Focus: Tamil music, vocal performance, and artistic expression
+- 🌟 Recognition: Demonstrated skill, dedication, confidence, and musical interpretation
+
+TAMA recognition highlights Mokshashree's commitment to developing her singing ability and sharing Tamil music with skill and confidence. Earning second place demonstrates consistent practice, stage readiness, musical understanding, and the ability to perform in a competitive environment.
+
+**Skills:** Vocal Performance | Tamil Music | Stage Confidence | Rhythm | Melody | Musical Expression
+
+[<img src="TAMA%202nd%20Price.png" width="450" height="380" alt="TAMA – Second Place">](TAMA%202nd%20Price.png)
 
 ---
 
@@ -51,7 +67,7 @@ Successfully analyzed a real-world business scenario involving economics, pricin
 
 **Skills:** Business Analysis | Marketing | Hospitality | Teamwork | Critical Thinking | Strategic Problem-Solving
 
-[<img src="DECA3rdPlace.png" width="400" height="330" alt="DECA Competition – Third Place">](DECA3rdPlace.png)
+[<img src="DECA3rdPlace.png" width="450" height="380" alt="DECA Competition – Third Place">](DECA3rdPlace.png)
 
 ---
 
@@ -68,7 +84,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 
 **Skills:** Responsibility | Respect | Integrity | Self-Discipline | Accountability | Positive Citizenship
 
-[<img src="StudentOfTheMonth.png" width="400" height="330" alt="Student of the Month">](StudentOfTheMonth.png)
+[<img src="StudentOfTheMonth.png" width="450" height="380" alt="Student of the Month">](StudentOfTheMonth.png)
 
 ---
 
@@ -77,7 +93,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 | Year | Activity | Details |
 |------|----------|---------|
 | 2025 | Telugu Popular & Film Music – Preparatory Course | Artium School of Music, [Certificate](artium-telugu-film-music-preparatory.pdf) |
-| 2026–2027 | Continued music and vocal development | Practicing performance, rhythm, melody, and artistic expression |
+| 2026–2027 | TAMA performance and continued musical development | Vocal practice, Tamil music, melody, rhythm, and artistic expression |
 
 **Currently learning:** Telugu popular & film music
 
@@ -87,7 +103,8 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 
 | Year | Activity | Recognition | Details |
 |------|----------|-------------|---------|
-| 2026 | DECA Regional Competition | 3rd Place | Hospitality Services Team Decision Making, 6/6 critical-thinking rating |
+| 2026 | TAMA Music Competition | 2nd Place | Tamil music and vocal performance |
+| 2026 | DECA Regional Competition | 3rd Place | Hospitality Services Team Decision Making |
 
 ---
 
@@ -103,6 +120,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 | Year | Achievement | Details |
 |------|-------------|---------|
 | 2024 | Student of the Month – Respect & Responsibility | Autrey Mill Middle School, nominated by Ms. Brill |
+| 2026 | TAMA Music Competition | 2nd Place in vocal performance |
 | 2026 | DECA Regional 3rd Place | Hospitality Services Team Decision Making |
 
 ---
@@ -110,6 +128,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 ## 🌟 Other Activities
 
 - Music and vocal performance
+- TAMA competitions and Tamil music
 - DECA competitions and business case analysis
 - Positive leadership and citizenship through PBIS recognition
 
@@ -121,6 +140,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 |------|-----------|
 | December 16, 2024 | Named Student of the Month – Respect & Responsibility at Autrey Mill Middle School |
 | October 19, 2025 | Completed Preparatory Level Certification in Telugu Popular & Film Music at Artium School of Music |
+| 2026 | Earned 2nd Place in TAMA competition |
 | December 8, 2026 | Earned 3rd Place at the DECA Regional Hospitality Services Team Decision Making competition |
 
 ---
@@ -129,6 +149,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 
 - Class 8 student with a passion for music, singing, YouTube content creation, and business competitions.
 - Completed Preparatory Level Certification in Telugu Popular & Film Music (2025).
+- Earned 2nd Place in TAMA music competition.
 - Earned 3rd Place at the DECA Regional Hospitality Services Team Decision Making competition (2026).
 - Recognized as Student of the Month for Respect & Responsibility at Autrey Mill Middle School (2024).
 
