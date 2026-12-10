@@ -38,7 +38,7 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 **TAMA is Telugu Association of Metro Atlanta**  
 **Competition name: Aksharala Allari**  
-**Category: Telugu writing, reading, and speaking — not singing**
+**Category: Telugu writing, reading, and speaking**
 
 🏆 **Award:** 2nd Place
 
