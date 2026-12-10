@@ -28,7 +28,7 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 **Skills:** Vocal Music | Performing Arts | Creativity | Self-Discipline | Cultural Awareness | Continuous Learning
 
-[<img src="artium-telugu-film-music-preparatory.png" width="300" height="220" alt="Certificate – Artium School of Music">](artium-telugu-film-music-preparatory.pdf)
+[<img src="artium-telugu-film-music-preparatory.png" width="400" height="330" alt="Certificate – Artium School of Music">](artium-telugu-film-music-preparatory.pdf)
 
 📄 [View / download certificate (PDF)](artium-telugu-film-music-preparatory.pdf)
 
@@ -51,7 +51,7 @@ Successfully analyzed a real-world business scenario involving economics, pricin
 
 **Skills:** Business Analysis | Marketing | Hospitality | Teamwork | Critical Thinking | Strategic Problem-Solving
 
-[<img src="DECA3rdPlace.png" width="300" height="220" alt="DECA Competition – Third Place">](DECA3rdPlace.png)
+[<img src="DECA3rdPlace.png" width="400" height="330" alt="DECA Competition – Third Place">](DECA3rdPlace.png)
 
 ---
 
@@ -68,7 +68,7 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 
 **Skills:** Responsibility | Respect | Integrity | Self-Discipline | Accountability | Positive Citizenship
 
-[<img src="StudentOfTheMonth.png" width="300" height="220" alt="Student of the Month">](StudentOfTheMonth.png)
+[<img src="StudentOfTheMonth.png" width="400" height="330" alt="Student of the Month">](StudentOfTheMonth.png)
 
 ---
 
