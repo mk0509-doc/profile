@@ -4,7 +4,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Mokshashree**! I'm a Class 8 student who enjoys music, singing, YouTube content creation, leadership, and business competitions. This page is a living record of my achievements in school and in my extra-curricular activities, and will be updated as I grow.
+Hi, I'm **Mokshashree**! I'm a Class 8 student who enjoys music, singing, YouTube content creation, leadership, and business competitions. This page is a living record of my achievements in school and activities.
 
 - 🎂 Birthday: 5th September
 - 📚 Studying: Class 8
@@ -24,7 +24,7 @@ Hi, I'm **Mokshashree**! I'm a Class 8 student who enjoys music, singing, YouTub
 - 🎭 Category: Performing Arts & Vocal Music
 - ✍️ Recognition: Signed by K. S. Chithra, Head of Faculty – South Film Music, and Ashish Joshi, CEO – Artium Academy
 
-Successfully completed the Preparatory Level of Telugu Popular & Film Music, developing vocal ability, rhythm, melody, artistic expression, cultural awareness, confidence, perseverance, and disciplined practice.
+Successfully completed the Preparatory Level of Telugu Popular & Film Music, developing vocal ability, rhythm, melody, artistic expression, cultural awareness, confidence, perseverance, and discipline.
 
 **Skills:** Vocal Music | Performing Arts | Creativity | Self-Discipline | Cultural Awareness | Continuous Learning
 
@@ -47,18 +47,11 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 
 Secured third place in the DECA Regional Hospitality Services Team Decision Making competition, demonstrating strong analytical thinking, business acumen, teamwork, and strategic problem-solving abilities.
 
-Successfully analyzed a real-world business scenario involving economics, pricing strategies, market competition, selling policies, and business risk management. Presented creative and practical business solutions to a judge and achieved an exemplary critical-thinking rating of 6/6.
+Successfully analyzed a real-world business scenario involving economics, pricing strategies, market competition, selling policies, and business risk management. Presented creative and practical business recommendations under competition conditions.
 
 **Skills:** Business Analysis | Marketing | Hospitality | Teamwork | Critical Thinking | Strategic Problem-Solving
 
----
-
-### 🌟 DECA Competition – Fourth Place
-
-- Participation and competition through the DECA program
-- Placement: 4th Place
-
-**Skills:** Business Knowledge | Communication | Teamwork | Decision-Making | Perseverance
+[![DECA Competition – Third Place](Deca.png)](Deca.png)
 
 ---
 
@@ -71,9 +64,11 @@ Successfully analyzed a real-world business scenario involving economics, pricin
 - 🌟 Recognition: PBIS (Positive Behavioral Interventions and Supports)
 - 📌 Category: Character Development & School Recognition
 
-Mokshashree was nominated as Student of the Month in recognition of her demonstration of respect and responsibility, two core pillars of the school's PBIS program. This honor highlights her positive character, personal accountability, maturity, and commitment to maintaining a respectful learning environment.
+Mokshashree was nominated as Student of the Month in recognition of her demonstration of respect and responsibility, two core pillars of the school's PBIS program. This honor highlights her positive character, accountability, and citizenship.
 
 **Skills:** Responsibility | Respect | Integrity | Self-Discipline | Accountability | Positive Citizenship
+
+[![Student of the Month](student-of-the-month.png)](student-of-the-month.png)
 
 ---
 
@@ -93,7 +88,6 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 | Year | Activity | Recognition | Details |
 |------|----------|-------------|---------|
 | 2026 | DECA Regional Competition | 3rd Place | Hospitality Services Team Decision Making, 6/6 critical-thinking rating |
-| 2026 | DECA Competition | 4th Place | Business analysis and team-based decision-making participation |
 
 ---
 
@@ -128,14 +122,13 @@ Mokshashree was nominated as Student of the Month in recognition of her demonstr
 | December 16, 2024 | Named Student of the Month – Respect & Responsibility at Autrey Mill Middle School |
 | October 19, 2025 | Completed Preparatory Level Certification in Telugu Popular & Film Music at Artium School of Music |
 | December 8, 2026 | Earned 3rd Place at the DECA Regional Hospitality Services Team Decision Making competition |
-| 2026–2027 | Earned 4th Place in an additional DECA competition |
 
 ---
 
 ## 📝 Short Profile (for quick sharing)
 
 - Class 8 student with a passion for music, singing, YouTube content creation, and business competitions.
-- Completed Preparatory Level Certification in Telugu Popular & Film Music from Artium School of Music (2025).
+- Completed Preparatory Level Certification in Telugu Popular & Film Music (2025).
 - Earned 3rd Place at the DECA Regional Hospitality Services Team Decision Making competition (2026).
 - Recognized as Student of the Month for Respect & Responsibility at Autrey Mill Middle School (2024).
 
