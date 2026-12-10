@@ -4,7 +4,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Mokshashree**! I'm a Class 8 student who enjoys music, singing, YouTube content creation, leadership, and business competitions. This page is a living record of my achievements in school and activities.
+Hi, I'm **Mokshashree**! I'm a Class 8 student who enjoys music, singing, YouTube content creation, leadership, and business competitions. This page is a living record of my achievements in school and beyond.
 
 - 🎂 Birthday: 5th September
 - 📚 Studying: Class 8
@@ -45,13 +45,13 @@ Successfully completed the Preparatory Level of Telugu Popular & Film Music, dev
 - 📅 Academic Year: 2026–2027
 - 🗓️ Date: December 8, 2026
 
-Secured third place in the DECA Regional Hospitality Services Team Decision Making competition, demonstrating strong analytical thinking, business acumen, teamwork, and strategic problem-solving abilities.
+Secured third place in the DECA Regional Hospitality Services Team Decision Making competition, demonstrating analytical thinking, business acumen, teamwork, and strategic problem-solving.
 
-Successfully analyzed a real-world business scenario involving economics, pricing strategies, market competition, selling policies, and business risk management. Presented creative and practical business recommendations under competition conditions.
+Successfully analyzed a real-world business scenario involving economics, pricing strategies, market competition, selling policies, and business risk management, then presented creative and practical solutions.
 
 **Skills:** Business Analysis | Marketing | Hospitality | Teamwork | Critical Thinking | Strategic Problem-Solving
 
-[![DECA Competition – Third Place](Deca.png)](Deca.png)
+[![DECA Competition – Third Place](DECA3rdPlace.png)](DECA3rdPlace.png)
 
 ---
 
@@ -64,11 +64,11 @@ Successfully analyzed a real-world business scenario involving economics, pricin
 - 🌟 Recognition: PBIS (Positive Behavioral Interventions and Supports)
 - 📌 Category: Character Development & School Recognition
 
-Mokshashree was nominated as Student of the Month in recognition of her demonstration of respect and responsibility, two core pillars of the school's PBIS program. This honor highlights her positive character, accountability, and citizenship.
+Mokshashree was nominated as Student of the Month in recognition of her demonstration of respect and responsibility, two core pillars of the school's PBIS program. This honor highlights her positive character and contributions to the school community.
 
 **Skills:** Responsibility | Respect | Integrity | Self-Discipline | Accountability | Positive Citizenship
 
-[![Student of the Month](student-of-the-month.png)](student-of-the-month.png)
+[![Student of the Month](StudentOfTheMonth.png)](StudentOfTheMonth.png)
 
 ---
 
